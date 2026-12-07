@@ -1,0 +1,205 @@
+{
+ "schema": "eshia.content/v1",
+ "slug": "mustadrik-al-wasail",
+ "language": "ar",
+ "direction": "rtl",
+ "source_language": "ar",
+ "source_files": [
+  "2652-ar-mostadrek-j1.epub",
+  "2652-ar-mostadrek-j2.epub",
+  "2652-ar-mostadrek-j3.epub",
+  "2652-ar-mostadrek-j4.epub",
+  "2652-ar-mostadrek-j5.epub",
+  "2652-ar-mostadrek-j6.epub",
+  "2652-ar-mostadrek-j7.epub",
+  "2652-ar-mostadrek-j8.epub",
+  "2652-ar-mostadrek-j9.epub",
+  "2652-ar-mostadrek-j10.epub",
+  "2652-ar-mostadrek-j11.epub",
+  "2652-ar-mostadrek-j12.epub",
+  "2652-ar-mostadrek-j13.epub",
+  "2652-ar-mostadrek-j14.epub",
+  "2652-ar-mostadrek-j15.epub",
+  "2652-ar-mostadrek-j16.epub",
+  "2652-ar-mostadrek-j17.epub",
+  "2652-ar-mostadrek-j18.epub",
+  "2652-ar-mostadrek-j19.epub",
+  "2652-ar-mostadrek-j20.epub",
+  "2652-ar-mostadrek-j21.epub",
+  "2652-ar-mostadrek-j22.epub",
+  "2652-ar-mostadrek-j23.epub",
+  "2652-ar-mostadrek-j24.epub",
+  "2652-ar-mostadrek-j25.epub",
+  "2652-ar-mostadrek-j26.epub",
+  "2652-ar-mostadrek-j27.epub",
+  "2652-ar-mostadrek-j28.epub",
+  "2652-ar-mostadrek-j29.epub",
+  "2652-ar-mostadrek-j30.epub"
+ ],
+ "stats": {
+  "files": 14086,
+  "blocks": 200506,
+  "pages": 13960,
+  "footnotes": 70497,
+  "images": 0,
+  "unresolved_anchors": 40,
+  "volumes": 30
+ },
+ "sharded": true,
+ "parts": [
+  {
+   "file": "parts/000.json",
+   "part": 0,
+   "volume": 1,
+   "chapters": 13,
+   "blocks": 14487,
+   "bytes": 4379079,
+   "first": "ch-001",
+   "last": "ch-013"
+  },
+  {
+   "file": "parts/001.json",
+   "part": 1,
+   "volume": 3,
+   "chapters": 10,
+   "blocks": 12055,
+   "bytes": 3802491,
+   "first": "ch-014",
+   "last": "ch-023"
+  },
+  {
+   "file": "parts/002.json",
+   "part": 2,
+   "volume": 5,
+   "chapters": 10,
+   "blocks": 11865,
+   "bytes": 4020090,
+   "first": "ch-024",
+   "last": "ch-033"
+  },
+  {
+   "file": "parts/003.json",
+   "part": 3,
+   "volume": 7,
+   "chapters": 13,
+   "blocks": 13199,
+   "bytes": 4064976,
+   "first": "ch-034",
+   "last": "ch-046"
+  },
+  {
+   "file": "parts/004.json",
+   "part": 4,
+   "volume": 9,
+   "chapters": 10,
+   "blocks": 11492,
+   "bytes": 3543196,
+   "first": "ch-047",
+   "last": "ch-056"
+  },
+  {
+   "file": "parts/005.json",
+   "part": 5,
+   "volume": 11,
+   "chapters": 10,
+   "blocks": 11778,
+   "bytes": 3829973,
+   "first": "ch-057",
+   "last": "ch-066"
+  },
+  {
+   "file": "parts/006.json",
+   "part": 6,
+   "volume": 13,
+   "chapters": 25,
+   "blocks": 14360,
+   "bytes": 4239766,
+   "first": "ch-067",
+   "last": "ch-091"
+  },
+  {
+   "file": "parts/007.json",
+   "part": 7,
+   "volume": 15,
+   "chapters": 21,
+   "blocks": 15153,
+   "bytes": 4269943,
+   "first": "ch-092",
+   "last": "ch-112"
+  },
+  {
+   "file": "parts/008.json",
+   "part": 8,
+   "volume": 17,
+   "chapters": 20,
+   "blocks": 12341,
+   "bytes": 3639976,
+   "first": "ch-113",
+   "last": "ch-132"
+  },
+  {
+   "file": "parts/009.json",
+   "part": 9,
+   "volume": 19,
+   "chapters": 12,
+   "blocks": 9564,
+   "bytes": 2687339,
+   "first": "ch-133",
+   "last": "ch-144"
+  },
+  {
+   "file": "parts/010.json",
+   "part": 10,
+   "volume": 21,
+   "chapters": 9,
+   "blocks": 12817,
+   "bytes": 3130511,
+   "first": "ch-145",
+   "last": "ch-153"
+  },
+  {
+   "file": "parts/011.json",
+   "part": 11,
+   "volume": 23,
+   "chapters": 12,
+   "blocks": 14275,
+   "bytes": 3373326,
+   "first": "ch-154",
+   "last": "ch-165"
+  },
+  {
+   "file": "parts/012.json",
+   "part": 12,
+   "volume": 25,
+   "chapters": 23,
+   "blocks": 13096,
+   "bytes": 2828437,
+   "first": "ch-166",
+   "last": "ch-188"
+  },
+  {
+   "file": "parts/013.json",
+   "part": 13,
+   "volume": 27,
+   "chapters": 78,
+   "blocks": 15174,
+   "bytes": 2396092,
+   "first": "ch-189",
+   "last": "ch-266"
+  },
+  {
+   "file": "parts/014.json",
+   "part": 14,
+   "volume": 29,
+   "chapters": 112,
+   "blocks": 18849,
+   "bytes": 2406022,
+   "first": "ch-267",
+   "last": "ch-378"
+  }
+ ],
+ "totals": {
+  "chapters": 378,
+  "blocks": 200505
+ }
+}
