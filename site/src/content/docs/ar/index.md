@@ -6,11 +6,8 @@ hero:
   title: "مستدرك الوسائل و مستنبط المسائل المجلد 1"
   tagline: "378 فصلاً · 13960 صفحة طباعية · 70497 حاشية"
   actions:
-    - text: تنزيل EPUB
-      link: https://github.com/OpenShiaLib/mustadrik-al-wasail/releases/latest/download/mustadrik-al-wasail-ar.epub
-      icon: download
-    - text: تنزيل PDF
-      link: https://github.com/OpenShiaLib/mustadrik-al-wasail/releases/latest/download/mustadrik-al-wasail-ar.pdf
+    - text: تنزيل المجلدات (ZIP)
+      link: https://github.com/OpenShiaLib/mustadrik-al-wasail/releases/latest/download/mustadrik-al-wasail-ar-volumes.zip
       icon: download
 ---
 

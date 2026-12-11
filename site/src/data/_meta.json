@@ -7,5 +7,6 @@
   ],
   "source_language": "ar",
   "author": "میرزا حسین محدث نوری",
-  "volumes": 30
+  "volumes": 30,
+  "exports": "volumes"
 }
