@@ -53,8 +53,8 @@
    "part": 0,
    "volume": 1,
    "chapters": 8,
-   "blocks": 6047,
-   "bytes": 1877828,
+   "blocks": 6037,
+   "bytes": 1871238,
    "first": "ch-001",
    "last": "ch-008"
   },
@@ -63,8 +63,8 @@
    "part": 1,
    "volume": 2,
    "chapters": 5,
-   "blocks": 7748,
-   "bytes": 2464285,
+   "blocks": 7742,
+   "bytes": 2459102,
    "first": "ch-009",
    "last": "ch-013"
   },
@@ -73,8 +73,8 @@
    "part": 2,
    "volume": 3,
    "chapters": 5,
-   "blocks": 5816,
-   "bytes": 1872261,
+   "blocks": 5794,
+   "bytes": 1866987,
    "first": "ch-014",
    "last": "ch-018"
   },
@@ -84,7 +84,7 @@
    "volume": 4,
    "chapters": 5,
    "blocks": 5815,
-   "bytes": 1907186,
+   "bytes": 1905886,
    "first": "ch-019",
    "last": "ch-023"
   },
@@ -93,8 +93,8 @@
    "part": 4,
    "volume": 5,
    "chapters": 5,
-   "blocks": 5025,
-   "bytes": 1749714,
+   "blocks": 5023,
+   "bytes": 1747695,
    "first": "ch-024",
    "last": "ch-028"
   },
@@ -103,8 +103,8 @@
    "part": 5,
    "volume": 6,
    "chapters": 5,
-   "blocks": 6419,
-   "bytes": 2247299,
+   "blocks": 6417,
+   "bytes": 2245813,
    "first": "ch-029",
    "last": "ch-033"
   },
@@ -114,7 +114,7 @@
    "volume": 7,
    "chapters": 8,
    "blocks": 7141,
-   "bytes": 2210972,
+   "bytes": 2209954,
    "first": "ch-034",
    "last": "ch-041"
   },
@@ -123,8 +123,8 @@
    "part": 7,
    "volume": 8,
    "chapters": 5,
-   "blocks": 5757,
-   "bytes": 1838470,
+   "blocks": 5751,
+   "bytes": 1834884,
    "first": "ch-042",
    "last": "ch-046"
   },
@@ -133,8 +133,8 @@
    "part": 8,
    "volume": 9,
    "chapters": 5,
-   "blocks": 6178,
-   "bytes": 1803353,
+   "blocks": 6176,
+   "bytes": 1802482,
    "first": "ch-047",
    "last": "ch-051"
   },
@@ -144,7 +144,7 @@
    "volume": 10,
    "chapters": 5,
    "blocks": 5025,
-   "bytes": 1724588,
+   "bytes": 1722388,
    "first": "ch-052",
    "last": "ch-056"
   },
@@ -153,8 +153,8 @@
    "part": 10,
    "volume": 11,
    "chapters": 4,
-   "blocks": 5173,
-   "bytes": 1787411,
+   "blocks": 5169,
+   "bytes": 1781754,
    "first": "ch-057",
    "last": "ch-060"
   },
@@ -163,8 +163,8 @@
    "part": 11,
    "volume": 12,
    "chapters": 6,
-   "blocks": 6105,
-   "bytes": 2009876,
+   "blocks": 6101,
+   "bytes": 2003451,
    "first": "ch-061",
    "last": "ch-066"
   },
@@ -173,8 +173,8 @@
    "part": 12,
    "volume": 13,
    "chapters": 12,
-   "blocks": 7048,
-   "bytes": 2135689,
+   "blocks": 7041,
+   "bytes": 2132217,
    "first": "ch-067",
    "last": "ch-078"
   },
@@ -184,7 +184,7 @@
    "volume": 14,
    "chapters": 13,
    "blocks": 6972,
-   "bytes": 2085360,
+   "bytes": 2081675,
    "first": "ch-079",
    "last": "ch-091"
   },
@@ -193,8 +193,8 @@
    "part": 14,
    "volume": 15,
    "chapters": 11,
-   "blocks": 7405,
-   "bytes": 2146781,
+   "blocks": 7401,
+   "bytes": 2141323,
    "first": "ch-092",
    "last": "ch-102"
   },
@@ -203,8 +203,8 @@
    "part": 15,
    "volume": 16,
    "chapters": 10,
-   "blocks": 7338,
-   "bytes": 2098702,
+   "blocks": 7336,
+   "bytes": 2088662,
    "first": "ch-103",
    "last": "ch-112"
   },
@@ -214,7 +214,7 @@
    "volume": 17,
    "chapters": 12,
    "blocks": 5972,
-   "bytes": 1902250,
+   "bytes": 1899527,
    "first": "ch-113",
    "last": "ch-124"
   },
@@ -224,7 +224,7 @@
    "volume": 18,
    "chapters": 8,
    "blocks": 5988,
-   "bytes": 1718325,
+   "bytes": 1714809,
    "first": "ch-125",
    "last": "ch-132"
   },
@@ -233,8 +233,8 @@
    "part": 18,
    "volume": 19,
    "chapters": 10,
-   "blocks": 9274,
-   "bytes": 2674949,
+   "blocks": 9270,
+   "bytes": 2674135,
    "first": "ch-133",
    "last": "ch-142"
   },
@@ -243,8 +243,8 @@
    "part": 19,
    "volume": 21,
    "chapters": 9,
-   "blocks": 12622,
-   "bytes": 3122997,
+   "blocks": 12492,
+   "bytes": 3126443,
    "first": "ch-143",
    "last": "ch-151"
   },
@@ -254,7 +254,7 @@
    "volume": 23,
    "chapters": 5,
    "blocks": 7116,
-   "bytes": 1811813,
+   "bytes": 1818523,
    "first": "ch-152",
    "last": "ch-156"
   },
@@ -264,7 +264,7 @@
    "volume": 24,
    "chapters": 5,
    "blocks": 6982,
-   "bytes": 1551006,
+   "bytes": 1553844,
    "first": "ch-157",
    "last": "ch-161"
   },
@@ -274,7 +274,7 @@
    "volume": 25,
    "chapters": 7,
    "blocks": 6549,
-   "bytes": 1512876,
+   "bytes": 1516980,
    "first": "ch-162",
    "last": "ch-168"
   },
@@ -283,8 +283,8 @@
    "part": 23,
    "volume": 26,
    "chapters": 22,
-   "blocks": 12362,
-   "bytes": 2511174,
+   "blocks": 12360,
+   "bytes": 2520620,
    "first": "ch-169",
    "last": "ch-190"
   },
@@ -293,8 +293,8 @@
    "part": 24,
    "volume": 28,
    "chapters": 144,
-   "blocks": 1336,
-   "bytes": 1645848,
+   "blocks": 1326,
+   "bytes": 1645523,
    "first": "ch-191",
    "last": "ch-334"
   },
@@ -304,13 +304,13 @@
    "volume": 30,
    "chapters": 160,
    "blocks": 677,
-   "bytes": 779782,
+   "bytes": 779971,
    "first": "ch-335",
    "last": "ch-494"
   }
  ],
  "totals": {
   "chapters": 494,
-  "blocks": 169890
+  "blocks": 169673
  }
 }
